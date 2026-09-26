@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "SuRakshaNet — Fake Govt Scheme Detector",
+  "version": "2.0.0",
+  "description": "Detects fake government scheme websites in real time using URL pattern ML, NLP page-content analysis, and visual similarity to official sites.",
+  "permissions": ["activeTab", "storage", "scripting", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*", "http://localhost:8000/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

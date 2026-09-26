@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SuRakshaNet</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="sn-popup">
+    <header class="sn-header">
+      <span class="sn-mark">SN</span>
+      <span class="sn-title">SuRakshaNet</span>
+    </header>
+
+    <div id="loading" class="sn-loading">Scanning current page…</div>
+
+    <div id="content" class="sn-content" style="display:none;">
+      <div class="sn-gauge-row">
+        <div class="sn-gauge">
+          <span id="scoreNum">--</span>
+        </div>
+        <div class="sn-verdict-block">
+          <div id="verdictBadge" class="sn-badge">--</div>
+          <div id="riskLevel" class="sn-risk">Risk: --</div>
+        </div>
+      </div>
+
+      <div class="sn-url" id="pageUrl">—</div>
+
+      <div class="sn-reasons" id="reasonsList"></div>
+
+      <button id="reportBtn" class="sn-report-btn">🚩 Report this site</button>
+    </div>
+
+    <div id="unavailable" class="sn-loading" style="display:none;">
+      Could not reach the SuRakshaNet backend.<br>Is the FastAPI server running on localhost:8000?
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

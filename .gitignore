@@ -1,0 +1,3 @@
+*.pkl
+backend/model/*.pkl*.pkl 
+backend/model/*.pkl 
